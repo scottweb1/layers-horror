@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/layers-horror/static/css/main.b3575b05.css",
+    "main.js": "/layers-horror/static/js/main.b38e29c3.js",
+    "index.html": "/layers-horror/index.html",
+    "main.b3575b05.css.map": "/layers-horror/static/css/main.b3575b05.css.map",
+    "main.b38e29c3.js.map": "/layers-horror/static/js/main.b38e29c3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3575b05.css",
+    "static/js/main.b38e29c3.js"
+  ]
+}
