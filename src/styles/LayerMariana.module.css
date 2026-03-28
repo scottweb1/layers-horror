@@ -1,0 +1,97 @@
+/* styles/LayerMariana.module.css */
+
+.root {
+  background: #000510;
+  color: #4488aa;
+  font-family: 'Share Tech Mono', monospace;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  animation: mariana-warp 5s ease-in-out infinite;
+}
+
+@keyframes mariana-warp {
+  0%, 100% { filter: hue-rotate(0deg) saturate(1); }
+  30%       { filter: hue-rotate(12deg) saturate(1.15); }
+  70%       { filter: hue-rotate(-12deg) saturate(0.85); }
+}
+
+.bgSymbol {
+  position: absolute;
+  font-size: 10px;
+  color: #112233;
+  pointer-events: none;
+  white-space: nowrap;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.depthBar {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #1a3344;
+  white-space: nowrap;
+  z-index: 10;
+}
+
+.floatEl {
+  position: absolute;
+  animation: float 7s ease-in-out infinite;
+  cursor: default;
+  z-index: 5;
+  transition: left 2s cubic-bezier(0.45, 0.05, 0.55, 0.95),
+              top  2s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0)   rotate(0deg); }
+  33%       { transform: translateY(-10px) rotate(0.8deg); }
+  66%       { transform: translateY(5px)  rotate(-0.5deg); }
+}
+
+.floatText {
+  display: block;
+  padding: 10px 14px;
+  border: 1px solid #112233;
+  background: rgba(0,5,16,0.8);
+  line-height: 1.5;
+  animation: rgb-drift 4s ease-in-out infinite;
+  color: #4488aa;
+}
+
+@keyframes rgb-drift {
+  0%, 100% { text-shadow: none; }
+  40%       { text-shadow: -2px 0 rgba(255,0,0,0.3), 2px 0 rgba(0,255,255,0.3); }
+}
+
+.clickableEl {
+  cursor: pointer;
+  z-index: 20;
+}
+
+.clickableEl .floatText {
+  border-color: #334455;
+  font-size: 20px;
+  letter-spacing: 2px;
+  animation: rgb-drift 2s ease-in-out infinite;
+}
+
+.clickableEl:hover .floatText {
+  filter: brightness(2);
+  border-color: #4488aa;
+}
+
+.footer {
+  position: absolute;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 10px;
+  color: #112233;
+  letter-spacing: 2px;
+  pointer-events: none;
+  white-space: nowrap;
+}

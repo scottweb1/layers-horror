@@ -1,0 +1,174 @@
+/* styles/LayerDeep.module.css */
+
+.root {
+  background: #0a0e14;
+  color: #7db8d4;
+  font-family: 'Share Tech Mono', monospace;
+  padding: 40px 24px;
+  min-height: 100vh;
+}
+
+.header {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #335566;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.terminal {
+  border: 1px solid #1e2d3d;
+  border-radius: 4px;
+  max-width: 720px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.titleBar {
+  background: #111c28;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  border-bottom: 1px solid #1e2d3d;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dots span {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.termTitle {
+  margin-left: 6px;
+  color: #446688;
+  font-size: 12px;
+}
+
+.recording {
+  margin-left: auto;
+  font-size: 10px;
+  color: #aa4444;
+  letter-spacing: 1px;
+}
+
+.body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Log */
+.logBox {
+  max-height: 180px;
+  overflow-y: auto;
+  font-size: 11px;
+  border: 1px solid #0d1b2a;
+  padding: 12px;
+  background: #060c12;
+  border-radius: 2px;
+}
+
+.logEntry {
+  padding: 2px 0;
+  border-bottom: 1px solid #0d1b2a;
+  line-height: 1.6;
+  color: #4488aa;
+}
+
+.logEntry.warn { color: #aa8844; }
+.logEntry.err  { color: #cc4444; }
+
+/* Files */
+.sectionLabel {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #2a4455;
+  margin-bottom: 10px;
+}
+
+.fileSection {
+  font-size: 12px;
+}
+
+.file {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #0d1b2a;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.file:hover { color: #88ccee; }
+
+.fileArrow { color: #335566; }
+.fileName  { flex: 1; }
+.fileSize  { color: #335566; font-size: 11px; }
+
+/* Login form */
+.formSection { display: flex; flex-direction: column; gap: 10px; }
+
+.input {
+  background: #050a10;
+  border: 1px solid #1e2d3d;
+  color: #7db8d4;
+  padding: 10px 14px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 13px;
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s;
+}
+
+.input:focus { border-color: #4488aa; }
+.input::placeholder { color: #1e3344; }
+
+.btn {
+  background: transparent;
+  border: 1px solid #1e2d3d;
+  color: #7db8d4;
+  padding: 10px 24px;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: background 0.2s;
+}
+
+.btn:hover { background: #111c28; }
+
+.loginMsg {
+  font-size: 12px;
+  padding: 6px 0;
+  letter-spacing: 1px;
+}
+
+.loginMsg.warn { color: #cc8844; }
+.loginMsg.err  { color: #ff4444; font-size: 15px; }
+
+/* Hidden path */
+.hiddenPath {
+  font-size: 11px;
+  transition: color 0.5s;
+  cursor: default;
+  padding: 4px 0;
+}
+
+.hiddenLink {
+  cursor: pointer;
+  text-decoration: underline;
+  color: #4488aa;
+}
+
+.hiddenLink:hover { color: #88ccee; }

@@ -1,0 +1,128 @@
+/* styles/Endings.module.css */
+
+.root {
+  background: #000;
+  font-family: 'Share Tech Mono', monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 24px;
+  animation: fade-in 1s ease;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+/* Per-ending backgrounds */
+.escape      { background: #000610; }
+.assimilation { background: #060004; }
+.observer    { background: #000603; }
+
+.inner {
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: 28px;
+  letter-spacing: 4px;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.escape .title      { color: #4488aa; }
+.assimilation .title {
+  color: #cc0055;
+  animation: pulse-red 2s ease-in-out infinite;
+}
+.observer .title    {
+  color: #00ff41;
+  animation: flicker 4s infinite;
+}
+
+@keyframes pulse-red {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.7; }
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  93%       { opacity: 1; }
+  94%       { opacity: 0.1; }
+  95%       { opacity: 1; }
+}
+
+.subtitle {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 32px;
+}
+
+.escape .subtitle      { color: #224455; }
+.assimilation .subtitle { color: #440022; }
+.observer .subtitle    { color: #005522; }
+
+.nodeMerge {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #330011;
+  margin-bottom: 24px;
+  font-family: 'Share Tech Mono', monospace;
+}
+
+.textBlock {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.line {
+  font-size: 13px;
+  line-height: 2;
+  animation: cascade-in 0.4s ease both;
+}
+
+.spacer { height: 12px; display: block; }
+
+.escape .line      { color: #336688; }
+.assimilation .line { color: #550033; }
+.observer .line    { color: #005533; }
+
+@keyframes cascade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  animation: cascade-in 0.6s ease;
+}
+
+.sessionId {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #1a1a1a;
+}
+
+.restartBtn {
+  background: transparent;
+  border: 1px solid #1a1a1a;
+  color: #333;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  padding: 10px 28px;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+
+.restartBtn:hover {
+  border-color: #444;
+  color: #666;
+}
