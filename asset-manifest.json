@@ -1,10 +1,13 @@
 {
   "files": {
-    "main.js": "/layers-horror/static/js/main.dcf755c9.js",
+    "main.css": "/layers-horror/static/css/main.a3da3d46.css",
+    "main.js": "/layers-horror/static/js/main.689721cd.js",
     "index.html": "/layers-horror/index.html",
-    "main.dcf755c9.js.map": "/layers-horror/static/js/main.dcf755c9.js.map"
+    "main.a3da3d46.css.map": "/layers-horror/static/css/main.a3da3d46.css.map",
+    "main.689721cd.js.map": "/layers-horror/static/js/main.689721cd.js.map"
   },
   "entrypoints": [
-    "static/js/main.dcf755c9.js"
+    "static/css/main.a3da3d46.css",
+    "static/js/main.689721cd.js"
   ]
 }
